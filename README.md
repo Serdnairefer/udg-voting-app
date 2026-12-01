@@ -16,7 +16,7 @@ An Android mobile application built for **Universidad de Guadalajara (UDG)** stu
 ### 2. Vote Integrity & Duplication Prevention
 * Stores cast ballots in a **Cloud Firestore** `votes` collection where every document ID is explicitly mapped to the authenticated voter's unique identifier (`user.getUid()`).
 * Before submitting a ballot, the client queries the `votes` collection for an existing document matching the user's UID—enforcing a strict **one-person, one-vote** rule and blocking duplicate submissions at the application and database levels.
-* Server side validation enforces vote duplication prevention by applying ('request.auth != null && request.auth.uid == userId && !exists(/databases/$(database)/documents/votes/$(userId))')
+* Server side validation enforces vote duplication prevention by applying (`request.auth != null && request.auth.uid == userId && !exists(/databases/$(database)/documents/votes/$(userId))`)
 
 ### 3. Real-Time Ballot & Tally Management
 * Leverages Cloud Firestore's document-oriented data model for low-latency vote persistence and structured candidate data retrieval.
