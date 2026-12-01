@@ -24,7 +24,7 @@ An Android mobile application built for **Universidad de Guadalajara (UDG)** stu
 ## Screenshots
 | Login Screen | Active Ballot | Vote Confirmation / Results |
 | :---: | :---: | :---: |
-| ![Login](docs/screenshots/login.png) | ![Ballot](docs/screenshots/voting.png) | ![Confirmation](docs/screenshots/results.png) |
+| ![Login](docs/screenshots/login.PNG) | ![Ballot](docs/screenshots/voting.PNG) | ![Confirmation](docs/screenshots/results.PNG) |
 
 ## Getting Started
 
