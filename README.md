@@ -36,5 +36,5 @@ An Android mobile application built for **Universidad de Guadalajara (UDG)** stu
 ### Local Setup
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/udg-voting-app.git](https://github.com/your-username/udg-voting-app.git)
+   git clone [https://github.com/Serdnairefer/udg-voting-app.git](https://github.com/Serdnairefer/udg-voting-app.git)
    cd udg-voting-app
